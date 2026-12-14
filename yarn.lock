@@ -1356,11 +1356,9 @@
 
 "@bsky.app/bottom-sheet@link:./modules/bottom-sheet":
   version "0.0.0"
-  uid ""
 
 "@bsky.app/expo-background-notification-handler@link:./modules/expo-background-notification-handler":
   version "0.0.0"
-  uid ""
 
 "@bsky.app/expo-dynamic-app-icon@^1.8.5":
   version "1.8.5"
@@ -1372,7 +1370,6 @@
 
 "@bsky.app/expo-emoji-picker@link:./modules/expo-emoji-picker":
   version "0.0.0"
-  uid ""
 
 "@bsky.app/expo-guess-language@^0.2.8":
   version "0.2.8"
@@ -1388,11 +1385,9 @@
 
 "@bsky.app/expo-orbis-gif-view@link:./modules/expo-orbis-gif-view":
   version "0.0.0"
-  uid ""
 
 "@bsky.app/expo-orbis-swiss-army@link:./modules/expo-orbis-swiss-army":
   version "0.0.0"
-  uid ""
 
 "@bsky.app/expo-scroll-edge-effect@^0.1.10":
   version "0.1.10"
@@ -1413,7 +1408,6 @@
 
 "@bsky.app/react-native-scroll-forwarder@link:./modules/react-native-scroll-forwarder":
   version "0.0.0"
-  uid ""
 
 "@bsky.app/react-native-uitextview@^2.7.1":
   version "2.7.1"
@@ -6801,7 +6795,6 @@ escodegen@^2.0.0:
 
 "eslint-plugin-bsky-internal@link:lint-rules":
   version "0.0.0"
-  uid ""
 
 eslint-plugin-react-native-a11y@^3.5.1:
   version "3.5.1"
@@ -6969,10 +6962,10 @@ expo-constants@~57.0.19, expo-constants@~57.0.21:
   dependencies:
     "@expo/env" "~2.4.3"
 
-expo-contacts@^57.0.6:
-  version "57.0.6"
-  resolved "https://registry.yarnpkg.com/expo-contacts/-/expo-contacts-57.0.6.tgz#3d2ee5e9d599784ff7a3d43431462619b3240053"
-  integrity sha512-bjgjyefgh82Vo1UY5xjStzg+opEQzPRltiIC1wfpPn4ZqUsm3pC0obHr8QF7ha+IU758cYXvvI1jZquvaJfdNA==
+expo-contacts@^58.0.12:
+  version "58.0.12"
+  resolved "https://registry.yarnpkg.com/expo-contacts/-/expo-contacts-58.0.12.tgz#f464b4e2baee5be237c1efa7eb819d8adc72a59a"
+  integrity sha512-UHIKRN48nkjPKmgt3HWR/vi8THit+rwd2dA9nh5jTPoTnQcEXZqMHatZple2isE0LqS0xOOnYBns5aH9zpLV0g==
 
 expo-dev-client@~57.0.19:
   version "57.0.19"
